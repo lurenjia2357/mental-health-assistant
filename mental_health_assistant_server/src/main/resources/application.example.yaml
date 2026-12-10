@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: mental_health_assistant_server
+  datasource:
+    url: jdbc:mysql://localhost:3306/mental_health_assistant_server_database?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+    username: your_database_username
+    password: your_database_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  ai:
+    openai:
+      api-key: your_deepseek_api_key
+      base-url: https://api.deepseek.com
+      chat:
+        model: deepseek-flash
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+
+jwt:
+  secret: your_jwt_secret_at_least_32_characters
+  expiration: 86400000
+  refresh-expiration: 604800000
+  header: Authorization
+  token-prefix: "Bearer "
+
+server:
+  port: 10086
+
+file:
+  upload-dir: ./src/main/java/org/example/mental_health_assistant_server/uploads/images/covers
