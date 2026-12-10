@@ -189,6 +189,3 @@ npm run build
 - 管理端接口统一校验 `UserType.ADMIN`
 - 真实配置文件 `application.yaml` 不纳入版本控制，仓库内只提供模板 `application.example.yaml`
 
-## 许可
-
-本项目仅用于学习与技术实践，不构成任何医疗建议或诊断依据。
